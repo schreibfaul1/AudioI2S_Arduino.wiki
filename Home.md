@@ -2,7 +2,7 @@ Installation instructions:
 
 1) Install **Git** as version management
 2) Install **VSCode** as IDE
-3) Install in VSCode as extension **PlatformIO IDE**
+3) Install in VSCode as extension **pioarduino IDE**
 4) Click on Clone Git repository... 
                         `https://github.com/schreibfaul1/ESP32_Arduino_ESPIDF.git`  ENTER
 ![image](https://github.com/user-attachments/assets/7806d712-0663-425e-9552-3ad9644275fe)
